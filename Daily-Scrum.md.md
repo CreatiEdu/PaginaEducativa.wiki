@@ -9,9 +9,9 @@ En esta sección se registran los avances del equipo en la semana.
 ### Avances del equipo
 - **Eric Matías Astrada**: Configuró su repositorio personal en GitHub, colaboró en el README, en la wiki y en el IEEE830.  
 - **Kevin Astrada**: Configuró su repositorio personal en GitHub, colaboró en el README, en la wiki y en el IEEE830.  
-- **Dolores Fernández Rubio**: Creó el primer borrador del diagrama de clases, apoyó en la generación del README y colaboró en el IEEE830
+- **Dolores Fernández Rubio**: Creó el primer borrador del diagrama de clases, apoyó en la generación del README y colaboró en el IEEE830.
 - **Franco Fernández Rubio**: Inició el DER (Diagrama Entidad-Relación) y participó en la edición del IEEE 830.  
-- **Alejandro Gariglio**: Se encargó de la recolección de datos institucionales, aportó en el README y colaboró en el IEEE830
+- **Alejandro Gariglio**: Se encargó de la recolección de datos institucionales, aportó en el README y colaboró en el IEEE830.
 - **Matías Rodríguez (Scrum Master)**: Organizó el tablero Kanban, coordinó las tareas del sprint y actualizó la documentación.
 
 ### Problemas encontrados
