@@ -15,7 +15,7 @@ En esta sección se registran los avances del equipo en la semana.
 - **Matías Rodríguez (Scrum Master)**: Organizó el tablero Kanban, coordinó las tareas del sprint y actualizó la documentación.
 
 ### Problemas encontrados
-- Problemas para hacer las reuniones 
+- Problemas para hacer las reuniones. 
 
 ### Próximos pasos
 - Completar el documento IEEE 830.  
