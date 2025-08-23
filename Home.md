@@ -1,7 +1,7 @@
 Página Web Educativa: CreatiEdu
 
 Bienvenidos a la wiki del **Proyecto Integrador I – ISPC (2025)**.  
-Este espacio documenta todo el desarrollo del proyecto bajo la metodología **Scrum**.
+Este espacio documenta todo el desarrollo del proyecto.
 
 ## Contenido
 - [Visión del Proyecto](./Vision-del-Proyecto.md)
