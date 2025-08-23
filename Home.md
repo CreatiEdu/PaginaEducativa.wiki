@@ -6,7 +6,6 @@ Este espacio documenta todo el desarrollo del proyecto bajo la metodología **Sc
 ## Contenido
 - [Visión del Proyecto](./Vision-del-Proyecto.md)
 - [Equipo](./Equipo.md)
-- [Metodología Scrum](./Scrum.md)
 - [Requerimientos (IEEE 830)](./Requerimientos-IEEE830.md)
 - [Diagramas](./Diagramas.md)
 - [Product Backlog y Sprints](./Backlog-Sprints.md)
