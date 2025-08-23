@@ -9,4 +9,6 @@ Este espacio documenta todo el desarrollo del proyecto.
 - [IEEE 830](./IEEE830.md)
 - [Diagramas](./Diagramas.md)
 - [Product Backlog y Sprints](./Backlog-Sprints.md)
+- [Dailys](./Daily-Scrum.md)
 - [Resultados](./Resultados.md)
+
