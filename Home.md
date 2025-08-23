@@ -6,7 +6,7 @@ Este espacio documenta todo el desarrollo del proyecto.
 ## Contenido
 - [Visión del Proyecto](./Vision-del-Proyecto.md)
 - [Equipo](./Equipo.md)
-- [IEEE 830](./Requerimientos-IEEE830.md)
+- [IEEE 830](./IEEE830.md)
 - [Diagramas](./Diagramas.md)
 - [Product Backlog y Sprints](./Backlog-Sprints.md)
 - [Resultados](./Resultados.md)
