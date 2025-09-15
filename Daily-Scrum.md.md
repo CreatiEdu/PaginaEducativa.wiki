@@ -21,22 +21,67 @@ En esta sección se registran los avances del equipo en la semana.
 - Completar el documento IEEE 830.  
 - Y agregar los enlaces a los Diagramas.
 
-## Sprint 1
+## **Sprint Review**
 
-- ### Planning
+**Devolución de los docentes:** 
+- Solo 3 miembros visibles en la organizacion
+- Solo se videncia una Daily, no hay planning, review (link al video) y la retrospective de cada Sprint
+- Crearon Issues pero no fueron asignadas a ningun milestone, se podrian asignar etiquetas.
+- Tecnologías utilizadas
+Lenguajes de desarrollo web: HTML, CSS, PYTHON Y PHP (No vamos a usar PHP en ningun momento, para eso esta Python)
+- El Diagrama Entidad-Relacion no se puede acceder. Falta el Modelo Relacional. En el Diagrama de clases, faltan lo metodos para gestionar noticias, el docente deberia ser otra clase, porque ademas habla de un usuario sin loguear y otro logueado
+- Revisar el IEEE830, trabajar mas en los requerimientos y su relacion con la Historias de Usuarios
 
-- Fecha:02/09/25
+## **Sprint Retrospective**
+**Fecha:** 08 de septiembre
 
-- ### Participantes: Todo el equipo
+**Participantes:** Todo el equipo
 
-- ### Objetivos: Definir el Scrum Master, Análisis de consigna y distribución de tareas.
+**Conclusiones:** Se acuerda realizar las correcciones y avanzar con el sprint 1
 
-- Scrum Master para Sprint 1 Kevin Astrada
-
-- Asignación de tareas por Kamban 
-
+---------
 
 
 
 
+# Sprint 1
+
+## **Planning**
+
+**Fecha**:02/09/25
+
+**Participantes**: Todo el equipo
+
+**Objetivos** : Definir el Scrum Master, Análisis de consigna y distribución de tareas.
+
+ Scrum Master para Sprint 1 Kevin Astrada
+
+ Asignación de tareas por Kamban 
+
+## **Daily Scrum**
+
+
+| Fecha       | Integrante | Acción realizada | Observaciones |
+|------------|------------|-----------------|---------------|
+| 00/09/2025 |           |      |  Ninguna |
+| 00/09/2025 |            |      | Ninguna |
+| 00/09/2025 |            |      | Ninguna |
+| 00/09/2025 |            |      | Ninguna |
+| 00/09/2025 |            |      | Ninguna |
+| 00/09/2025 |            |      | Ninguna |
+| 00/09/2025 |            |      | Ninguna |
+| 00/09/2025 |            |      | Ninguna |
+| 00/09/2025 |            |      | Ninguna |
+
+## **Sprint Review**
+**Observaciones del equipo:**
+
+**Devolución de los docentes:**
+
+## **Sprint Retrospective**
+**Fecha:**
+
+**Participantes:**
+
+**Conclusiones:**
 
