@@ -11,5 +11,6 @@ Este espacio documenta todo el desarrollo del proyecto.
 - [Product Backlog y Sprints](./Backlog-Sprints.md)
 - [Dailys](./Daily-Scrum.md)
 - [Resultados](./Resultados.md)
-- [Historia de Usuario] (https://docs.google.com/spreadsheets/d/193KdGUI9rkhkk8x6GEketGZvV6vja8qQ/edit?usp=sharing&ouid=101502349528424942401&rtpof=true&sd=true)
+- [Historia de usuarios](https://docs.google.com/spreadsheets/d/193KdGUI9rkhkk8x6GEketGZvV6vja8qQ/edit?usp=sharing&ouid=101502349528424942401&rtpof=true&sd=true)
+
 
