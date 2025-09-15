@@ -21,3 +21,22 @@ En esta sección se registran los avances del equipo en la semana.
 - Completar el documento IEEE 830.  
 - Y agregar los enlaces a los Diagramas.
 
+## Sprint 1
+
+- ###Planning
+
+- Fecha:02/09/25
+
+- ###Participantes: Todo el equipo
+
+- ###Objetivos: Definir el Scrum Master, Análisis de consigna y distribución de tareas.
+
+- Scrum Master para Sprint 1 Kevin Astrada
+
+- Asignación de tareas por Kamban 
+
+
+
+
+
+
