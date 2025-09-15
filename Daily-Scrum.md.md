@@ -23,13 +23,13 @@ En esta sección se registran los avances del equipo en la semana.
 
 ## Sprint 1
 
-- ###Planning
+- ### Planning
 
 - Fecha:02/09/25
 
-- ###Participantes: Todo el equipo
+- ### Participantes: Todo el equipo
 
-- ###Objetivos: Definir el Scrum Master, Análisis de consigna y distribución de tareas.
+- ### Objetivos: Definir el Scrum Master, Análisis de consigna y distribución de tareas.
 
 - Scrum Master para Sprint 1 Kevin Astrada
 
