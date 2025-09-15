@@ -58,7 +58,7 @@ Lenguajes de desarrollo web: HTML, CSS, PYTHON Y PHP (No vamos a usar PHP en nin
 
 ## **Planning**
 
-**Fecha**:02/09/25
+**Fecha**:09/09/25
 
 **Participantes**: Todo el equipo
 
