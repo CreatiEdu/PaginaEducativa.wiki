@@ -10,6 +10,6 @@ Este espacio documenta todo el desarrollo del proyecto.
 - [Diagramas](./Diagramas.md)
 - [Product Backlog y Sprints](./Backlog-Sprints.md)
 - [Ceremonia Scrum](./Scrum.md)
-- [Historia de usuarios](https://docs.google.com/spreadsheets/d/193KdGUI9rkhkk8x6GEketGZvV6vja8qQ/edit?usp=sharing&ouid=101502349528424942401&rtpof=true&sd=true)
+- [Historia de usuarios](https://1drv.ms/x/c/6598c0f3efdbc77b/EbSTMhSME6xEgOVl8Vj0w7EB7-CEbwTrq2D8uAkjLhd2YA?e=x7GCH4)
 
 
