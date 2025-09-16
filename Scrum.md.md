@@ -81,7 +81,7 @@ Lenguajes de desarrollo web: HTML, CSS, PYTHON Y PHP (No vamos a usar PHP en nin
 | 11/09/2025 |Alejandro Gariglio|Actualizar index.html y form.html| Ninguna |
 | 12/09/2025 |Matías Astrada|Finalicé el formulario del frontend asignado en mi issue.      | Ninguna |
 | 13/09/2025 |Fernandez Rubio Dolores|Se mostro el diseño de la pag y se subio al repositorio| Se agrego otra pag de otros productos que ofrece la institución|
-13/09/2025| Alejandro Gariglio| gestión de usuarios y rool en el backend|ninguna|
+|14/09/2025| Alejandro Gariglio| gestión de usuarios y rool en el backend|ninguna|
 | 14/09/2025 |Matias Rodriguez|Realizacion del login y DB en el backend| Ninguna |
 | 15/09/2025 |Fernandez Rubio Dolores| Se subieron cambios de feature/dolores a dev   | Ninguna |
 | 15/09/2025 |Matias Rodriguez| Se subieron cambios de feature-Backend a dev   | Ninguna |
