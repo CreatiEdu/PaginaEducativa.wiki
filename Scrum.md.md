@@ -76,6 +76,7 @@ Lenguajes de desarrollo web: HTML, CSS, PYTHON Y PHP (No vamos a usar PHP en nin
 | 09/09/2025 |Todo el equipo|Reunion para revisar correciones y acordar acciones para el sprint 1|  Ninguna |
 | 10/09/2025 |Astrada kevin| distribucion de tareas por kanban| Ninguna |
 | 10/09/2025 |Astrada Kevin|realización del index | Ninguna |
+| 10/09/2035 | Gariglio Alejandro|prototipo de la página | Ninguna|
 | 10/09/2025 |Fernandez Rubio Dolores|inicio de la tarea asignada y realización de consultas sobre los prodcutos de la pag| Se consulta sobre agregar otros productos aparte del sistema de cuotas|
 | 00/09/2025 |            |      | Ninguna |
 | 12/09/2025 |Matías Astrada|Finalicé el formulario del frontend asignado en mi issue.      | Ninguna |
