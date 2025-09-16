@@ -78,7 +78,7 @@ Lenguajes de desarrollo web: HTML, CSS, PYTHON Y PHP (No vamos a usar PHP en nin
 | 10/09/2025 |Astrada Kevin|realización del index | Ninguna |
 | 10/09/2035 |Alejandro Gariglio|prototipo de la página | Ninguna|
 | 10/09/2025 |Fernandez Rubio Dolores|inicio de la tarea asignada y realización de consultas sobre los prodcutos de la pag| Se consulta sobre agregar otros productos aparte del sistema de cuotas|
-| 11/09/2025 |Alejandro Gariglio|actualizar index.html| Ninguna |
+| 11/09/2025 |Alejandro Gariglio|actualizar index.html y form.html| Ninguna |
 | 12/09/2025 |Matías Astrada|Finalicé el formulario del frontend asignado en mi issue.      | Ninguna |
 | 13/09/2025 |Fernandez Rubio Dolores|Se mostro el diseño de la pag y se subio al repositorio| Se agrego otra pag de otros productos que ofrece la institución|
 13/09/2025| Alejandro Gariglio| gestión de usuarios y rool|ninguna|
