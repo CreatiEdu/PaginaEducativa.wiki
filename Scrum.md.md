@@ -80,14 +80,16 @@ Lenguajes de desarrollo web: HTML, CSS, PYTHON Y PHP (No vamos a usar PHP en nin
 | 10/09/2025 |Fernandez Rubio Dolores|inicio de la tarea asignada y realización de consultas sobre los prodcutos de la pag| Se consulta sobre agregar otros productos aparte del sistema de cuotas|
 | 11/09/2025 |Alejandro Gariglio|Actualizar index.html y form.html| Ninguna |
 | 12/09/2025 |Matías Astrada|Finalicé el formulario del frontend asignado en mi issue.      | Ninguna |
+| 12/09/2025 |Fernandez Rubio Franco | Se inicio la tarea para la creacion del scripsts y tablas      | Ninguna |
 | 13/09/2025 |Fernandez Rubio Dolores|Se mostro el diseño de la pag y se subio al repositorio| Se agrego otra pag de otros productos que ofrece la institución|
 |14/09/2025| Alejandro Gariglio| gestión de usuarios y rool en el backend|ninguna|
+|14/09/2025| Fernandez Rubio Franco | actualizacion de la wiki, readme y se subio al repositorio el scripts MSQL|ninguna|
 | 14/09/2025 |Matias Rodriguez|Realizacion del login y DB en el backend| Ninguna |
 | 15/09/2025 |Fernandez Rubio Dolores| Se subieron cambios de feature/dolores a dev   | Ninguna |
 | 15/09/2025 |Matias Rodriguez| Se subieron cambios de feature-Backend a dev   | Ninguna |
 
 ## **Sprint Review**
-**Observaciones del equipo:**
+**Observaciones del equipo:** Se dialogo sobre  los resultados obtenidos y las dificultades, se realizan las ultimas actualizaciones en la wiki.
 
 **Devolución de los docentes:**
 
