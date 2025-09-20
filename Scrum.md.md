@@ -66,7 +66,7 @@ Lenguajes de desarrollo web: HTML, CSS, PYTHON Y PHP (No vamos a usar PHP en nin
 
  Scrum Master para Sprint 1 Kevin Astrada
 
- Asignación de tareas por Kamban 
+ Asignación de tareas por Kanban 
 
 ## **Daily Scrum**
 
