@@ -91,7 +91,9 @@ Lenguajes de desarrollo web: HTML, CSS, PYTHON Y PHP (No vamos a usar PHP en nin
 ## **Sprint Review**
 **Observaciones del equipo:** Se dialogo sobre  los resultados obtenidos y las dificultades, se realizan las ultimas actualizaciones en la wiki.
 
-**Devolución de los docentes:**
+**Devolución de los docentes:** Se solicita revisar DER  y modelo relacional, de script sql  (no necesita repetir la sentencia use db a cada rato),  Se solicita incorporar mas validaciones desde HTML, agregar nombre a los inputs. Cada sección debe tener un encabezado (H1). El Menu Nuestros servicios (nivel primario/secundario) no vincular a archivos que aun no existen. usar #. 
+-Revisar en Wiki secciones como archivos .md, unificar algunos puntos dentro de la HOME. (Equipo, vision). Se unificaría Backlog con Scrum.
+ Las US en ISSUES, solo hay cargadas como tareas técnicas, no hay vinculación con las US (Hist de Usuarios).
 
 ## **Sprint Retrospective**
 **Fecha:**
@@ -99,4 +101,24 @@ Lenguajes de desarrollo web: HTML, CSS, PYTHON Y PHP (No vamos a usar PHP en nin
 **Participantes:**
 
 **Conclusiones:**
+
+
+# Sprint 2
+
+## **Planning**
+
+**Fecha**:0/10/25
+
+**Participantes**: Todo el equipo
+
+**Objetivos** : Análisis de consigna y distribución de tareas.
+
+ Scrum Master para Sprint 2 Matias Astrada
+
+ Asignación de tareas por Kanban 
+
+## **Daily Scrum**
+
+
+
 
