@@ -4,7 +4,13 @@ En esta sección se registran los avances del equipo en la semana.
 
 ---
 
-## Sprint 0 (Semana 1)
+## Sprint 0 
+
+Realización tareas iniciales de organización y planificación.
+Elaboración del documento bajo el estándar IEEE 830.
+Creación del el archivo Readme del proyecto.
+Realización de los diagramas de clase y de E-R
+
 
 ### Avances del equipo
 - **Eric Matías Astrada**: Configuró su repositorio personal en GitHub, colaboró en el README, en la wiki y en el IEEE830.  
@@ -55,6 +61,15 @@ Lenguajes de desarrollo web: HTML, CSS, PYTHON Y PHP (No vamos a usar PHP en nin
 
 
 # Sprint 1
+
+Frontend: 
+
+Realización de la producción del sitio web navegable con estructura HTML, semántica, estilos CSS y Bootstrap con un mínimo de 3 páginas web inicialmente. Páginas web candidatas: landing page o Home, servicios/productos presentando una galería de fotos con posibilidad de acceder a la descripción de cada producto o servicio, un formulario de contacto.
+
+Backend:
+
+Creacion de un usuario nuevo (REGISTRO) y posterior inicio de sesión (LOGIN), diferenciando roles y con persistencia de datos (conexión a MySQL). Usuario estándar. Para acceder sólo a sus datos personales y poder editarlos. Admin. Para visualizar el listado de usuarios registrados, cambiar el rol de un usuario y eliminar usuarios.
+
 
 ## **Planning**
 
