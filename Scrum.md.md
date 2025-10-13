@@ -122,18 +122,36 @@ Creacion de un usuario nuevo (REGISTRO) y posterior inicio de sesión (LOGIN), d
 
 ## **Planning**
 
-**Fecha**:0/10/25
+**Fecha**:2/10/25
 
 **Participantes**: Todo el equipo
 
-**Objetivos** : Análisis de consigna y distribución de tareas.
+**Objetivos**: Análisis de consigna y distribución de tareas.
 
  Scrum Master para Sprint 2 Matias Astrada
 
  Asignación de tareas por Kanban 
 
 ## **Daily Scrum**
+| Fecha       | Integrante | Acción realizada | Observaciones |
+|------------|------------|-----------------|---------------|
+| 6/10/2025 |Matías Astrada| Distribución de tareas por kanban| Ninguna|
+| 8/10/2025 |Matías Astrada| Agregó validaciones HTML| Ninguna|
+| 10/10/2025|Matías Rodríguez| Agregó los favicons| Ninguna|
+|10/10/2025 | Todo el equipo |Reunión para revisar correcciones y aclarar dudas |Ninguna|
+| 12/10/2025| Matías Astrada| Agregó funcionalidad al formulario| Ninguna|
+| 12/10/2025| Kevin Astrada| Agrego validaciones de inicio de sesión| Ninguna|
+| 13/10/2025| Matías Astrada| Realizó los niveles educativos| Ninguna|
+|            |            |                 |               |
+|            |            |                 |               |
+|            |            |                 |               |
+|            |            |                 |               |
+|            |            |                 |               |
+|            |            |                 |               |
+|            |            |                 |               |
 
+## **Sprint Review**
+**Observaciones del equipo:** 
 
-
+**Devolución de los docentes:** 
 
