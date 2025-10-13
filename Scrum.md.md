@@ -141,12 +141,13 @@ Creacion de un usuario nuevo (REGISTRO) y posterior inicio de sesión (LOGIN), d
 | 6/10/2025 |Matías Astrada| Distribución de tareas por kanban| Ninguna|
 | 8/10/2025 |Matías Astrada| Agregó validaciones HTML| Ninguna|
 | 10/10/2025|Matías Rodríguez| Agregó los favicons| Ninguna|
-|10/10/2025 | Todo el equipo |Reunión para revisar correcciones y aclarar dudas |Ninguna|
+| 10/10/2025| Todo el equipo |Reunión para revisar correcciones y aclarar dudas |Ninguna|
 | 12/10/2025| Matías Astrada| Agregó funcionalidad al formulario| Ninguna|
+| 12/10/2025| Alejandro Gariglio| creación y actualización de las tablas de base de datos| Ninguna|
 | 12/10/2025| Kevin Astrada| Agrego validaciones de inicio de sesión| Ninguna|
 | 12/10/2025| Fernandez Rubio Dolores| Actualiza los diagramas| Ninguna|
 | 13/10/2025| Matías Astrada| Realizó los niveles educativos| Ninguna|
-|            |            |                 |               |
+| 13/10/2025| Todo el equipo| Ultima revision del formaluario IEEE830 Pagina Educativa| Ninguna  |
 |            |            |                 |               |
 |            |            |                 |               |
 |            |            |                 |               |
