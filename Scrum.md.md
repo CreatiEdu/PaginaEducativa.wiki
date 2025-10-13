@@ -122,15 +122,18 @@ Creacion de un usuario nuevo (REGISTRO) y posterior inicio de sesión (LOGIN), d
 
 ## **Planning**
 
-**Fecha**:2/10/25
+**Fecha:** 02/10/2025  
+**Participantes:** Todo el equipo  
+**Scrum Master:** Matías Astrada  
 
-**Participantes**: Todo el equipo
+**Objetivos**: 
+- Analizar la consigna del Sprint 2.
+- Completar y subir el documento IEEE830 actualizado (formato PDF).
+- Actualizar diagramas DER y de clases.
+- Actualizar Wiki con registros y documentación.
+- Crear y asignar Issues con Milestone.
+- Subir video de revisión (Sprint Review).
 
-**Objetivos**: Análisis de consigna y distribución de tareas.
-
- Scrum Master para Sprint 2 Matias Astrada
-
- Asignación de tareas por Kanban 
 
 ## **Daily Scrum**
 | Fecha       | Integrante | Acción realizada | Observaciones |
@@ -152,6 +155,11 @@ Creacion de un usuario nuevo (REGISTRO) y posterior inicio de sesión (LOGIN), d
 
 ## **Sprint Review**
 **Observaciones del equipo:** 
+- Se implementaron validaciones HTML y login.
+- Se mejoró la presentación visual de la página (favicon, estructura y niveles educativos).
 
 **Devolución de los docentes:** 
+
+## **Sprint Retrospective**
+
 
