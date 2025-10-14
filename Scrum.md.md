@@ -144,11 +144,14 @@ Creacion de un usuario nuevo (REGISTRO) y posterior inicio de sesión (LOGIN), d
 | 10/10/2025| Todo el equipo |Reunión para revisar correcciones y aclarar dudas |Ninguna|
 | 12/10/2025| Matías Astrada| Agregó funcionalidad al formulario| Ninguna|
 | 12/10/2025| Alejandro Gariglio| creación y actualización de las tablas de base de datos| Ninguna|
+| 12/10/2025| Franco Fernandez| inicio la tarea asignada de Crear el módulo gestión-productos.py| Ninguna|
+| 12/10/2025| Franco Fernandez| inicio la tarea asignada de crear modulo de conexión y salida a MySQL| Ninguna|
 | 12/10/2025| Kevin Astrada| Agrego validaciones de inicio de sesión| Ninguna|
 | 12/10/2025| Fernandez Rubio Dolores| Actualiza los diagramas| Ninguna|
 | 13/10/2025| Matías Astrada| Realizó los niveles educativos| Ninguna|
 | 13/10/2025| Todo el equipo| Ultima revision del formaluario IEEE830 Pagina Educativa| Ninguna  |
-|            |            |                 |               |
+| 12/10/2025| Franco Fernandez| realizacion de modulo de conexión y salida a MySQL| Ninguna|
+| 12/10/2025| Franco Fernandez| realizacion de Crear el módulo gestión-productos.py| Ninguna|
 |            |            |                 |               |
 |            |            |                 |               |
 |            |            |                 |               |
