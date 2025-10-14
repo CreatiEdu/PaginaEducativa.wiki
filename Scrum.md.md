@@ -148,10 +148,10 @@ Creacion de un usuario nuevo (REGISTRO) y posterior inicio de sesión (LOGIN), d
 | 12/10/2025| Fernandez Rubio Dolores| Actualiza los diagramas| Ninguna|
 | 13/10/2025| Matías Astrada| Realizó los niveles educativos| Ninguna|
 | 13/10/2025| Fernández Rubio Franco| Refactoriza las conexiones| Ninguna|
+| 13/10/2025| Fernández Rubio Franco| Crear el módulo gestion_productos.py. Implementar las funciones de Crear, Listar, Modificar y Eliminar productos.| Ninguna|
 | 13/10/2025| Alejandro Gariglio| Realizó diagrama de Casos de Uso | Ninguna|
 | 13/10/2025| Todo el equipo| Ultima revisión del formulario IEEE830 Pagina Educativa| Ninguna|
-
-
+| 13/10/2025| Todo el equipo| Elaboración del video | Ninguna|
 ## **Sprint Review**
 **Observaciones del equipo:** 
 - Se implementaron validaciones HTML y login.
