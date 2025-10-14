@@ -1,1 +1,2 @@
-Link del documento IEEE 830: https://docs.google.com/document/d/1KjBABT0tLuGB3t5Q6gMSNtqCTUMP7L4V/edit?usp=sharing&ouid=106312206788916309870&rtpof=true&sd=true
+Link del documento IEEE 830: https://drive.google.com/file/d/1LZYMlhAX6K6ZlXp-rhMcj2pDNmEttQO0/view?usp=sharing
+
